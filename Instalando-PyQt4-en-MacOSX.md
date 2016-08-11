@@ -33,3 +33,9 @@ python3
 import PyQt4
 ```
 Si se muestran los caracteres ">>" y ningún error entonces salió todo super!
+
+###Errores clásicos:
+Aquí pondré errores que han tenido algunas personas al momento de instalar la librería.
+Al momento de ejecutar el comando make se obtiene un error relacionado al archivo sip.h, eso se puede solucionar de la siguiente forma. Vamos a la siguiente ruta: Macintosh>Librería>Frameworks>Python.framework>Versions>3.5>include>python3.5m
+Aqui deberemos poner el archivo faltante el cual lo puedes descargar [aquí](https://mega.nz/#!PNgFWBYJ!bUh2MmCoATAr9Jquk1VVlwpZTUbCZv3SJH9bpzBdorg)
+Con eso debería bastar, solo queda correr nuevamente desde la instrucción make. salu2!
