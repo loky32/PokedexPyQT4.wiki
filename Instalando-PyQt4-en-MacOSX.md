@@ -8,6 +8,10 @@ Una de las librerías claves para ejecutar PyQt4 es SIP, esta la podremos conseg
 ```sh
 pip3 install sip
 ```
+Finalizando esto ya estaremos listos para instalar PyQt4 (wujuu!)
+
+### Descarga e instalación:
+Para descargar la librería lo pueden buscar en la sección de descarga de los proovedores del software [PyQt4](https://www.riverbankcomputing.com/software/pyqt/download)
 
 ```sh
 # Una vez en la carpeta
