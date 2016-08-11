@@ -11,9 +11,25 @@ pip3 install sip
 Finalizando esto ya estaremos listos para instalar PyQt4 (wujuu!)
 
 ### Descarga e instalación:
-Para descargar la librería lo pueden buscar en la sección de descarga de los proovedores del software [PyQt4](https://www.riverbankcomputing.com/software/pyqt/download)
+Para descargar la librería lo pueden buscar en la sección de descarga de los proovedores del software [PyQt4](https://www.riverbankcomputing.com/software/pyqt/download) seleccinando la versión para OS X. Una vez descargado procedemos a descomprimir el archivo, dentro de este encontraremos varios scripts de python, de estos el que nos interesa en particular es configure-ng.py el que se encargará de la configuración para la correcta instalación en nuestro sistema.
+Nos dirigimos al terminal, luego iremos a la ruta de nuestra carpeta, pueden hacerlo mediante el siguiente comando:
 
 ```sh
-# Una vez en la carpeta
+cd (arrastra la carpeta aquí luego del espacio)
+```
+Con eso ya estaremos en la ruta correcta. Ahora correremos el script de Python.
+```sh
+# Corremos el configure
 python3 configure-ng.py
 ```
+Esto puede tardar un momento pues generará algunos archivos, una vez finalizado tendremos más datos en nuestra carpeta. Posterior a esto crearemos el make y lo instalaremos con el siguiente comando linea por linea:
+```sh
+make
+make install
+```
+Eso sería todo! ahora podemos probar si quedó bien instalado, para ello correremos lo siguiente linea por linea:
+```sh
+python3
+import PyQt4
+```
+Si se muestran los caracteres ">>" y ningún error entonces salió todo super!
