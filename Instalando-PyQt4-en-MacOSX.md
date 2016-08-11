@@ -22,7 +22,7 @@ Con eso ya estaremos en la ruta correcta. Ahora correremos el script de Python.
 # Corremos el configure
 python3 configure-ng.py
 ```
-Esto puede tardar un momento pues generará algunos archivos, una vez finalizado tendremos más datos en nuestra carpeta. Posterior a esto crearemos el make y lo instalaremos con el siguiente comando linea por linea:
+Esto puede tardar un momento pues generará algunos archivos, una vez finalizado tendremos más datos en nuestra carpeta. Posterior a esto crearemos el make y lo instalaremos con los siguientes comandos linea por linea:
 ```sh
 make
 make install
