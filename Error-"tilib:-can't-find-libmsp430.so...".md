@@ -1,6 +1,6 @@
 Hola! estoy probando una MSP430 y he tenido problemas al subir el código a la placa por lo cual decidí investigar y aprendí como resolverlo, aquí va!
 
-Vamos a descargar en primer lugar el programa Energia para linux [aquí](http://energia.nu/downloads/downloadv3.php?file=energia-0101E0017-linux.tgz)
+Vamos a descargar en primer lugar el programa Energia para linux [aquí](http://energia.nu/downloads/downloadv3.php?file=energia-0101E0017-linux.tgz) (versión 0101E0017)
 
 Descomprimimos y arrastramos hasta la "Carpeta Personal"(esto es solo para hacer todo mas fácil xD)
 luego vamos al terminal y escribimos:
