@@ -2,10 +2,10 @@ Hola! estoy probando una MSP430 y he tenido problemas al subir el código a la p
 
 Vamos a descargar en primer lugar el programa Energia para linux [aquí](http://energia.nu/downloads/downloadv3.php?file=energia-0101E0017-linux.tgz)
 
-Descomprimimos y arrastramos hasta la "Carpeta Personal"(esto es solo para hacer todo mas facil xD)
+Descomprimimos y arrastramos hasta la "Carpeta Personal"(esto es solo para hacer todo mas fácil xD)
 luego vamos al terminal y escribimos:
 ```sh
-cd energia-0101E0011/hardware/tools/msp430/bin/
+cd energia-0101E0017/hardware/tools/msp430/bin/
 ```
 Una vez dentro de la carpeta copiaremos el archivo libmsp430.so mediante el comando cp a la librería del sistema con el siguiente comando:
 ```sh
